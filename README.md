@@ -1,6 +1,8 @@
-## Gene Ontology · Independent study guide
+## Gene Ontology (GO-Plus) · Independent study guide
 
-[Open Gene Ontology · Mitotic cell cycle in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#gene-ontology-cell-cycle) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/go/) · [Publisher resource](https://github.com/geneontology/go-ontology)
+[Explore Gene Ontology Plus (GO-Plus) in WebVOWL](https://webvowl.thompsonaxiomata.com/#go-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#gene-ontology-cell-cycle) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/go/) · [Publisher resource](https://github.com/geneontology/go-ontology)
+
+v2026-12-21 · 2026-12-21 · Gene Ontology Consortium. Includes 52,116 GO identifiers plus imported terms from other vocabularies. [Publisher download](https://github.com/geneontology/go-ontology/releases/download/v2026-12-21/go-plus.owl.gz) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
 Distinguish molecular function, biological process and cellular component. Trace imported chemical and cell terms before comparing annotations.
 
