@@ -1,3 +1,21 @@
+## Gene Ontology · Independent study guide
+
+[Open Gene Ontology · Mitotic cell cycle in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#gene-ontology-cell-cycle) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/go/) · [Publisher resource](https://github.com/geneontology/go-ontology)
+
+Distinguish molecular function, biological process and cellular component. Trace imported chemical and cell terms before comparing annotations.
+
+```mermaid
+flowchart LR
+    A["Gene product"] -->|"has activity"| B["Kinase activity"]
+    B -->|"contributes to"| C["Cell signaling"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [geneontology/go-ontology](https://github.com/geneontology/go-ontology) at [`22aed8ff9a`](https://github.com/geneontology/go-ontology/commit/22aed8ff9a92d158f17b2fec7031d821ce17ccb0). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 [![Build Status](https://github.com/geneontology/go-ontology/workflows/CI/badge.svg)](https://github.com/geneontology/go-ontology/actions?query=workflow%3ACI)
 
 # Repository for GO Ontology
