@@ -2,7 +2,7 @@
 
 [Explore Gene Ontology Plus (GO-Plus) in WebVOWL](https://webvowl.thompsonaxiomata.com/#go-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#gene-ontology-cell-cycle) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/go/) · [Publisher resource](https://github.com/geneontology/go-ontology)
 
-v2026-12-21 · 2026-12-21 · Gene Ontology Consortium. Includes 52,116 GO identifiers plus imported terms from other vocabularies. [Publisher download](https://github.com/geneontology/go-ontology/releases/download/v2026-12-21/go-plus.owl.gz) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
+v2026-12-28 · 2026-12-28 · Gene Ontology Consortium. Release-wide class counts include imported and deprecated identifiers where present. [Publisher download](https://github.com/geneontology/go-ontology/releases/download/v2026-12-28/go-plus.owl.gz) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
 Distinguish molecular function, biological process and cellular component. Trace imported chemical and cell terms before comparing annotations.
 
@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [geneontology/go-ontology](https://github.com/geneontology/go-ontology) at [`22aed8ff9a`](https://github.com/geneontology/go-ontology/commit/22aed8ff9a92d158f17b2fec7031d821ce17ccb0). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This personal fork follows [geneontology/go-ontology](https://github.com/geneontology/go-ontology) at [`9d4a380439`](https://github.com/geneontology/go-ontology/commit/9d4a3804399d78c3f32e35e1753158f2453f2089). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
