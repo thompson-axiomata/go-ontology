@@ -1,8 +1,12 @@
-## Gene Ontology (GO-Plus) · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Gene Ontology (GO-Plus) · Independent study guide
 
 [Explore Gene Ontology Plus (GO-Plus) in WebVOWL](https://webvowl.thompsonaxiomata.com/#go-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#gene-ontology-cell-cycle) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/go/) · [Publisher resource](https://github.com/geneontology/go-ontology)
 
 v2026-12-28 · 2026-12-28 · Gene Ontology Consortium. Release-wide class counts include imported and deprecated identifiers where present. [Publisher download](https://github.com/geneontology/go-ontology/releases/download/v2026-12-28/go-plus.owl.gz) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Gene Ontology (GO) architecture: top level, reused ontologies, function and location, biological process"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/go-ontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/go-ontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Gene Ontology (GO-Plus), 32 of its best-connected classes"></a></p>
 
@@ -52,5 +56,3 @@ Instructions for editing the ontology can be found in the [GO wiki/Ontology sect
  - A Jenkins job produces SNAPSHOT releases every second day- https://build.geneontology.org/job/geneontology/job/pipeline/job/snapshot/
     * The S3 bucket for go-data-product-snapshot/ontology/, mapped to http://snapshot.geneontology.org/ontology/, is redirected to from the OBO Library PURL (http://purl.obolibrary.org/obo/go/snapshot/FOO)
  - A Jenkins job produces monthly production releases (https://build.geneontology.org/job/geneontology/job/pipeline/job/release/)
-
-
