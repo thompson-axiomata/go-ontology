@@ -1,6 +1,6 @@
 ## Gene Ontology (GO-Plus) · Independent study guide
 
-[Explore Gene Ontology Plus (GO-Plus) in WebVOWL](https://webvowl.thompsonaxiomata.com/#go-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#gene-ontology-cell-cycle) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/go/) · [Publisher resource](https://github.com/geneontology/go-ontology)
+[Explore Gene Ontology Plus (GO-Plus) in WebVOWL](https://webvowl.thompsonaxiomata.com/#go-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#gene-ontology-cell-cycle) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/go/) · [Publisher resource](https://github.com/geneontology/go-ontology) · [Official documentation](https://geneontology.org/docs/ontology-documentation/)
 
 v2026-12-28 · 2026-12-28 · Gene Ontology Consortium. Release-wide class counts include imported and deprecated identifiers where present. [Publisher download](https://github.com/geneontology/go-ontology/releases/download/v2026-12-28/go-plus.owl.gz) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
