@@ -1,0 +1,11 @@
+# Thompson Axiomata LLC — Brent Alexander Thompson
+[package]
+name = "explore"
+version = "0.1.0"
+edition = "2021"
+authors = ["Brent Alexander Thompson, Thompson Axiomata LLC"]
+
+[dependencies]
+oxigraph = { version = "0.5", default-features = false } # in memory, no RocksDB build
+
+[workspace]
