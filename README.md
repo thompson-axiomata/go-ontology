@@ -8,6 +8,8 @@ More general documentation about GO can be found on the [GO website](http://gene
 
 You should __NOT__ use this repository to download production versions of GO.
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## Ontology Editors
 
 Instructions for editing the ontology can be found in the [GO wiki/Ontology section](http://wiki.geneontology.org/index.php/Ontology_Development#Editing_the_Ontology). 
