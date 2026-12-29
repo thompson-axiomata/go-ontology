@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [geneontology/go-ontology](https://github.com/geneontology/go-ontology) at [`9d4a380439`](https://github.com/geneontology/go-ontology/commit/9d4a3804399d78c3f32e35e1753158f2453f2089). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [geneontology/go-ontology](https://github.com/geneontology/go-ontology) at [`9d4a380439`](https://github.com/geneontology/go-ontology/commit/9d4a3804399d78c3f32e35e1753158f2453f2089). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
